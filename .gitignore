@@ -33,3 +33,7 @@ yarn-error.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Gizli ve yerel yapay zeka dosyalari
+GEMINI.md
+gemini.md
